@@ -22,6 +22,7 @@ function getLetterGrade(percentage) {
 // Function to calculate weighted component grade
 function calculateComponentGrade(grades, weights) {
     // TODO: Calculate weighted average of grades using weights
+    
 }
 
 // Function to generate feedback based on grades
