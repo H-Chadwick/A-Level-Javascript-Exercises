@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 // Function to convert percentage to letter grade
 function getLetterGrade(percentage) {
+    
     // TODO: Implement grade boundaries
     // A*: 90% and above
     // A: 80-89%
